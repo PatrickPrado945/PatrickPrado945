@@ -1,73 +1,79 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=120&section=header" width="100%"/>
+
 # Patrick Prado
 
-**Lead Architect @ NTT | Pos-Graduacao em Engenharia de IA**
+**Lead Architect @ NTT** · Pós-Graduação em Engenharia de IA
 
-Arquiteto de solucoes com foco em inovacao, apaixonado por Inteligencia Artificial e desenvolvimento de software. Nas horas vagas, gosto de desenvolver projetos pessoais e contar historias.
+Arquiteto de soluções com 10+ anos em desenvolvimento de software.
+Foco em arquitetura escalável, inteligência artificial aplicada e automações inteligentes.
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PatrickPrado945)
-
-</div>
-
----
-
-## Sobre mim
-
-- **Lead Architect** na [NTT](https://www.ntt.com/)
-- Cursando **Pos-Graduacao em Engenharia de Inteligencia Artificial**
-- Aplicando **Machine Learning** e **Deep Learning** em projetos reais e academicos
-- Entusiasta de arquitetura de software, boas praticas e solucoes escalaveis
-
-## Tecnologias e Ferramentas
-
-**Linguagens de Programacao**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-
-**Inteligencia Artificial e Data Science**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-**Arquitetura e Infraestrutura**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-## Projetos em Destaque
-
-### [Analise de Sentimentos - ML & Deep Learning](https://github.com/PatrickPrado945/ML_Emotion)
-> Comparacao de 7 algoritmos (Regressao Linear, Logistica, SVM, Random Forest, Dense NN, LSTM, Conv1D) para classificacao de sentimentos em portugues brasileiro. Projeto academico da Pos em Engenharia de IA.
-
-## Estatisticas do GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PatrickPrado945&show_icons=true&theme=tokyonight&locale=pt-br&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickPrado945&layout=compact&theme=tokyonight&locale=pt-br&hide_border=true)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PatrickPrado945)
 
 </div>
 
 ---
 
+### 🎯 Sobre
+
+```text
+Cargo atual    Lead Architect @ NTT
+Formação       Pós-Graduação em Engenharia de Inteligência Artificial
+Localização    Uberlândia, MG — Brasil
+Foco           Arquitetura de Software · IA Aplicada · Automação
+```
+
+### 🛠️ Stack
+
+**Linguagens**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**IA & Data Science**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+
+**Infra & DevOps**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+### 📌 Projetos em Destaque
+
+| Projeto | Descrição |
+|---|---|
+| [**ML_Emotion**](https://github.com/PatrickPrado945/ML_Emotion) | Comparação de 7 algoritmos de ML e Deep Learning para análise de sentimentos em português brasileiro |
+
+### 📊 GitHub Stats
+
 <div align="center">
 
-*"Arquitetura boa e codigo limpo nao sao luxo, sao requisito."*
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=PatrickPrado945&show_icons=true&theme=github_dark&hide_border=true&count_private=true&locale=pt-br"/>
+&nbsp;
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickPrado945&layout=compact&theme=github_dark&hide_border=true&locale=pt-br"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=80&section=footer" width="100%"/>
 
 </div>
